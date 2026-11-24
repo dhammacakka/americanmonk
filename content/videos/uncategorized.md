@@ -4,6 +4,14 @@ title: "No Category Videos"
 
 ## No Category Videos
 
+{{< video-card id="_DSyX_jlEeo" title="Calming Meditation Is Streamlined" date="2026-11-24" >}}
+
+{{< /video-card >}}
+
+{{< video-card id="Xu2pTdTURtk" title="Why the Buddha Wanted Out" date="2026-11-24" >}}
+
+{{< /video-card >}}
+
 {{< video-card id="DfFuZLvJFiw" title="Parent's Permission 2" date="2026-11-18" >}}
 Here I explain how I got permission from my parents while speaking to my parent's friends while they were present.
 {{< /video-card >}}
