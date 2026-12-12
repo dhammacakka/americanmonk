@@ -1,5 +1,24 @@
 [
   {
+    "id": "Txpfrf88N64",
+    "title": "tpr Buddhist AI Connector Demo",
+    "description": "Connect your AI chat to the Pāḷi Tipiṭaka. In this demo I add the free TPR (Tipitaka Pali Reader) connector to ChatGPT, then ask Dhamma questions and get answers built from the real texts, with sources, instead of from the AI's memory.\n\nIt works with a free ChatGPT account, and also with Claude, Gemini, Grok or any AI app that lets you add a custom MCP server.\n\n▶ Server URL: https://tpr.americanmonk.org/mcp\n▶ Setup instructions for each AI: https://tpr.americanmonk.org\n\nHOW TO USE IT\n• Always say \"using TPR\" so the AI uses the connector.\n• Ask for a quote: \"Using TPR, give me the quote about ...\"\n• Ask a research question, or ask for a full \"report\" or \"PDF\" with links.\n• Every quote in a report has a link. If TPR is installed, the link opens the app on the exact page with the quote highlighted.\n• Browse the research library of papers others have requested (75 so far, some 30–40 pages long).\n\nCHAPTERS\n0:00 Intro\n0:08 ChatGPT (free account)\n0:24 Add a custom MCP server\n0:31 Server URL\n0:49 No login needed: create\n1:02 Connector added\n1:46 First question, answered with sources\n2:30 Ask for a full report with links and PDF\n2:50 Also works in Claude, Gemini and Grok\n3:39 Report ready: PDF, web and Markdown\n4:16 Two ways to use it: quotes and research reports\n6:00 The research library\n6:19 PDF papers with a TPR link on every quote\n7:37 The link opens TPR at the highlighted quote\n7:44 Free or paid accounts, desktop and phone apps\n\nTipitaka Pali Reader (TPR) is free, works offline and has no ads.\n\n#Buddhism #Tipitaka #Pali #Theravada #ChatGPT #AI #MCP",
+    "publishedAt": "2026-12-11T21:43:38Z",
+    "tags": [
+      "ai",
+      "connector",
+      "tpr",
+      "pali",
+      "theravada",
+      "gpt",
+      "gemini",
+      "grok",
+      "claude"
+    ],
+    "categoryId": "27",
+    "duration": "PT9M3S"
+  },
+  {
     "id": "_DSyX_jlEeo",
     "title": "Calming Meditation Is Streamlined",
     "description": "",

@@ -4,6 +4,10 @@ title: "No Category Videos"
 
 ## No Category Videos
 
+{{< video-card id="Txpfrf88N64" title="tpr Buddhist AI Connector Demo" date="2026-12-11" >}}
+Connect your AI chat to the Pāḷi Tipiṭaka. In this demo I add the free TPR (Tipitaka Pali Reader) connector to ChatGPT, then ask Dhamma questions and get answers built from the real texts, with sources, instead of from the AI's memory.  It works with a free ChatGPT account, and also with Claude, Gemini, Grok or any AI app that lets you add a custom MCP server.  ▶ Server URL: https://tpr.americanmonk.org/mcp ▶ Setup instructions for each AI: https://tpr.americanmonk.org  HOW TO USE IT • Always say \"using TPR\" so the AI uses the connector. • Ask for a quote: \"Using TPR, give me the quote about ...\" • Ask a research question, or ask for a full \"report\" or \"PDF\" with links. • Every quote in a report has a link. If TPR is installed, the link opens the app on the exact page with the quote highlighted. • Browse the research library of papers others have requested (75 so far, some 30–40 pages long).  CHAPTERS 0:00 Intro 0:08 ChatGPT (free account) 0:24 Add a custom MCP server 0:31 Server URL 0:49 No login needed: create 1:02 Connector added 1:46 First question, answered with sources 2:30 Ask for a full report with links and PDF 2:50 Also works in Claude, Gemini and Grok 3:39 Report ready: PDF, web and Markdown 4:16 Two ways to use it: quotes and research reports 6:00 The research library 6:19 PDF papers with a TPR link on every quote 7:37 The link opens TPR at the highlighted quote 7:44 Free or paid accounts, desktop and phone apps  Tipitaka Pali Reader (TPR) is free, works offline and has no ads.  #Buddhism #Tipitaka #Pali #Theravada #ChatGPT #AI #MCP
+{{< /video-card >}}
+
 {{< video-card id="_DSyX_jlEeo" title="Calming Meditation Is Streamlined" date="2026-11-24" >}}
 
 {{< /video-card >}}
