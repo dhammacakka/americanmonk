@@ -75,6 +75,6 @@
     }
   ],
   "generator": "pub",
-  "generatorVersion": "3.14.3",
+  "generatorVersion": "3.14.4",
   "pubCache": "file:///home/runner/.pub-cache"
 }
