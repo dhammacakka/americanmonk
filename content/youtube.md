@@ -12,7 +12,7 @@ description: "Bhante Subhūti – YouTube videos organised by topic."
     <a href="/videos/shorts/" class="no-underline db">
       <div class="bg-card pa4 br3 shadow-4 w-100 h5 flex flex-column items-center justify-center tc hover-bg-light-gray pointer">
         <i class="fa-solid fa-film fa-3x mb3" style="color:#7E57C2;"></i>
-        <h3 class="f5 fw6 mt2 dark-gray">Shorts (39)</h3>
+        <h3 class="f5 fw6 mt2 dark-gray">Shorts (40)</h3>
       </div>
     </a>
   </div>

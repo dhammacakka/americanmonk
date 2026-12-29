@@ -4,6 +4,10 @@ title: "Shorts Videos"
 
 ## Shorts Videos
 
+{{< video-card id="a9prW9c5mPs" title="slice and dice:  Abhidhamma vs Suttanta method." date="2026-12-28" >}}
+
+{{< /video-card >}}
+
 {{< video-card id="XhkymW23qIM" title="Why Monks Have Multi-color Robes?" date="2026-08-03" >}}
 Why is it that some monks have robes made out of many different colors, while most monks seem to have a single robe color?  Actually, all monks must wear robes that are stitched together from small pieces of cloth. Because they are usually dyed the same color, you might not notice the seams, but they are there. The Buddha once looked at a rice paddy field and really liked the pattern. Ever since then, that became the standard robe pattern for the monks.  So why do some monks have multiple colors then?  As a robe gets old, a monk might patch the worn-out cloth with whatever scraps of fabric he can find. After several years, the robe becomes entirely made out of patched pieces of cloth. I once did this with my lower robe for four years, but ultimately gave it up because it was just too much work to constantly repair.  Monks are allowed to choose to make robes either entirely from discarded cloths or from new cloths. In most monasteries, we have many extra robes that are slightly used from temporary ordinations, or they are just undesired and eventually abandoned.  We don't normally throw away these robes. Instead, they are kept in the sewing room or in the storage room. A monk can take these discarded robes and sew a robe together in order to follow a dhutaṅga ascetic practice of wearing paṃsukūla (discarded/rag) robes.  And that is why some robes have multiple colors!  If you want more information, search for \"American Monk\" and \"robe information\" or visit Americanmonk.org to read my full article on monks' robes.
 {{< /video-card >}}
